@@ -1,0 +1,10 @@
+openai
+pydantic
+python-dotenv
+Pillow
+datasets
+pandas
+requests
+tqdm
+pymupdf
+tenacity

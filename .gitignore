@@ -1,0 +1,13 @@
+img/
+Task_1/__pycache__/
+Task_1/config.py
+Task_2/__pycache__/
+Task_3/__pycache__/
+Task_2/test.py
+.vscode/
+.env
+venv/
+Task_2/sample.json
+cls
+__pycache__/
+*.pyc
